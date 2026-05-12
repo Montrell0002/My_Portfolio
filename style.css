@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Redirect</title>
+  <meta http-equiv="refresh" content="0; url=index.php">
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      font-family: system-ui, sans-serif;
+      background: #0b1225;
+      color: #cbd5e1;
+      text-align: center;
+    }
+    a {
+      color: #60a5fa;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <div>
+    <h1>Loading portfolio...</h1>
+    <p>If you are not redirected, <a href="index.php">click here</a>.</p>
+  </div>
+</body>
+</html>
